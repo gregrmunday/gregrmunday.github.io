@@ -24,7 +24,7 @@
       "label": "Conference abstract",
       "year": "2026",
       "sort_date": "2026-00-00",
-      "venue": "EMS2026 , 2026",
+      "venue": "EGU26 , 2026",
       "doi": "10.5194/ems2026-226",
       "url": "https://doi.org/10.5194/ems2026-226",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:0EnyYjriUFMC"
@@ -38,7 +38,7 @@
       "label": "Conference abstract",
       "year": "2026",
       "sort_date": "2026-00-00",
-      "venue": "EGU26 , 2026",
+      "venue": "European Geosciences Union General Assembly 2026 (EGU26), held 3-8 May, 2026 … , 2026",
       "doi": "10.5194/egusphere-egu26-6946",
       "url": "https://doi.org/10.5194/egusphere-egu26-6946",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:8k81kl-MbHgC"
@@ -269,10 +269,19 @@
       "citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:kNdYIx-mwKoC"
     },
     {
+      "scholar_id": "xtzdb1IAAAAJ:8k81kl-MbHgC",
+      "title": "Assessing emulated multi-century global mean sea level projections-the Sea Level Emulator Intercomparison Project (SLEIP)",
+      "year": "2026",
+      "venue": "European Geosciences Union General Assembly 2026 (EGU26), held 3-8 May, 2026 … , 2026",
+      "doi": "",
+      "citation_count": 0,
+      "citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:8k81kl-MbHgC"
+    },
+    {
       "scholar_id": "xtzdb1IAAAAJ:0EnyYjriUFMC",
       "title": "Climate change attribution of the compound 2013/14 winter storms flooding in Somerset, UK",
       "year": "2026",
-      "venue": "EMS2026 , 2026",
+      "venue": "EGU26 , 2026",
       "doi": "",
       "citation_count": 0,
       "citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:0EnyYjriUFMC"
@@ -285,15 +294,6 @@
       "doi": "",
       "citation_count": 0,
       "citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:hqOjcs7Dif8C"
-    },
-    {
-      "scholar_id": "xtzdb1IAAAAJ:8k81kl-MbHgC",
-      "title": "Assessing emulated multi-century global mean sea level projections-the Sea Level Emulator Intercomparison Project (SLEIP)",
-      "year": "2026",
-      "venue": "EGU26 , 2026",
-      "doi": "",
-      "citation_count": 0,
-      "citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=xtzdb1IAAAAJ&pagesize=100&citation_for_view=xtzdb1IAAAAJ:8k81kl-MbHgC"
     },
     {
       "scholar_id": "xtzdb1IAAAAJ:5nxA0vEk-isC",
